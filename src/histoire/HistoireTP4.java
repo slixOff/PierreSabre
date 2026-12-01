@@ -1,5 +1,6 @@
 package histoire;
 
+import personnages.Commercant;
 import personnages.Humain;
 
 public class HistoireTP4 {
@@ -13,5 +14,11 @@ public class HistoireTP4 {
 		Prof.acheter("jeu", 2);
 		Prof.parler("Je n'ai plus que "+Prof.getArgent()+" sous en poche. Je ne peux meme pas m'offrir un kimono à 50 sous.");
 		
+		Commercant Marco = new Commercant ("Marco",20);
+		Marco.direBonjour();
+		Marco.seFaireExtorquer();
+		Marco.recevoir(15);
+		Marco.parler(Marco.getArgent() +" sous! Je te remercie généreux donnateur!");
+		Marco.boire();
 	}
 }
